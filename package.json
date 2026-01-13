@@ -1,0 +1,17 @@
+{
+  "name": "hello-bardhi-server",
+  "version": "1.0.0",
+  "description": "A simple Node server that prints Hello Bardhi",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
